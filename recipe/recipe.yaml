@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.14.0"
+  version: "1.14.1"
 
 package:
   name: shtab
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/shtab/shtab-${{ version }}.tar.gz
-  sha256: ff101043cdee47828918062a1c56b047569d3592b856aa62638ffada5567c6eb
+  sha256: b05d36b83f4ac8887efae49c722f4feaa5b5529c700c365646ed78975cedd17b
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-build-isolation --no-deps
   python:
